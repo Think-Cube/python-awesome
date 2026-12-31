@@ -78,7 +78,7 @@ A curated list of awesome Python frameworks, libraries, tools, and resources for
 * [LlamaIndex](https://www.llamaindex.ai/) – data framework for LLM-based applications.
 * [Mirascope](https://mirascope.com/) – library for building LLM-powered applications.
 * [openai](https://github.com/openai/openai-python) – official Python SDK for the OpenAI API.
-* [Outlines](https://outlines-dev.github.io/outlines/) – guided text generation with LLMs.
+* [Outlines](https://dottxt-ai.github.io/outlines/) – guided text generation with LLMs.
 
 ---
 
@@ -86,7 +86,7 @@ A curated list of awesome Python frameworks, libraries, tools, and resources for
 
 * [Alembic](https://alembic.sqlalchemy.org/) – database migration tool for SQLAlchemy.
 * [asyncpg](https://github.com/MagicStack/asyncpg) – high-performance async PostgreSQL client.
-* [Beanie](https://beanie-odm.dev/) – async Python ODM for MongoDB.
+* [Beanie](https://docs.beanie.one/) – async Python ODM for MongoDB.
 * [motor](https://motor.readthedocs.io/) – async Python driver for MongoDB.
 * [Peewee](http://docs.peewee-orm.com/) – small, expressive ORM.
 * [psycopg](https://www.psycopg.org/) – PostgreSQL adapter for Python.
@@ -181,7 +181,7 @@ A curated list of awesome Python frameworks, libraries, tools, and resources for
 * [attrs](https://www.attrs.org/) – Python classes without boilerplate.
 * [cattrs](https://cattrs.readthedocs.io/) – complex custom class converters for attrs.
 * [marshmallow](https://marshmallow.readthedocs.io/) – ORM/ODM/framework-agnostic library for object serialization.
-* [msgspec](https://jcristharif.com/msgspec/) – fast serialization and validation library.
+* [msgspec](https://msgspec.dev/) – fast serialization and validation library.
 * [orjson](https://github.com/ijl/orjson) – fast, correct Python JSON library.
 * [protobuf](https://protobuf.dev/getting-started/pythontutorial/) – Protocol Buffers serialization.
 * [Pydantic](https://docs.pydantic.dev/) – data validation using Python type annotations.
